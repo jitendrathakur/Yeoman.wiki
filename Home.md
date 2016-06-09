@@ -1,4 +1,4 @@
-
+npm install grunt-contrib-jshint --save-dev
   cd setup/
   968  node --version && npm --version
   969  npm update
